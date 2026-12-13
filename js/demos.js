@@ -8,8 +8,7 @@ var demos = [
     {title: "NVIDIA GB300 tester busbar assembly",
      description: "A robot assembling busbars on NVIDIA GB300 tester boards. For the full long-horizon task, it has to place the busbar and jigs on the board, tighten screws following a specific order, and remove the jigs.",
      media: [
-         {youtube: "ZSXQW6PLJrM", caption: "Live at GTC 2026"},
-         {video: "./assets/busbar_grid.mp4", poster: "./assets/posters/busbar_grid.jpg", caption: "Policy robust to distractors and lighting changes"}
+         {youtube: "ZSXQW6PLJrM", caption: "Live demo at GTC San Jose 2026"}
      ]
     },
     {title: "Humanoid desk cleanup",
@@ -38,10 +37,11 @@ var demos = [
 // Real-world deployments, rendered by the same code as the demos above.
 var deployment = [
     {description: ["Bimanual UR deployed on a real assembly line at the Foxconn factory in Texas, July 2026 (<a href='https://blogs.nvidia.com/blog/skild-ai-s1-physical-ai/'>NVIDIA blog</a>). "
-                   + "The robot is an upgraded version of the one from the GTC demo.<br><br>"
+                   + "The robot is an upgraded version of the one from the GTC San Jose demo.<br><br>"
                    + "Each server board arrives with slight variations in pose and appearance, and the robot must adapt to them to install the busbars correctly."],
      media: [
-         {video: "./assets/server_factory.mp4", poster: "./assets/posters/server_factory.jpg"}
+         {video: "./assets/server_factory.mp4", poster: "./assets/posters/server_factory.jpg", caption: "Foxconn factory, Texas, July 2026"},
+         {video: "./assets/gtc_dc_timelapse.mp4", poster: "./assets/posters/gtc_dc_timelapse.jpg", caption: "A replica of the deployed robot, shown live at GTC DC 2026"}
      ]
     }
 ];
